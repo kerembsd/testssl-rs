@@ -1,0 +1,14 @@
+[package]
+name = "testssl-rs"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-2.0-only"
+description = "Standalone Rust port of testssl/testssl.sh, transpiled from Bash via bash2rust"
+repository = "https://github.com/kerembsd/testssl-rs"
+
+[workspace]
+
+[dependencies]
+libc = "0.2"
+regex = "1"
+thiserror = "2.0"
